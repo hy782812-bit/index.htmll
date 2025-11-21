@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Profile Card</title>
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background: #f5f6fa;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .card{
+        background: white;
+        width: 320px;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .card img{
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #ddd;
+        margin-bottom: 15px;
+    }
+
+    .name{
+        font-size: 1.4rem;
+        font-weight: bold;
+        margin-bottom: 8px;
+    }
+
+    .desc{
+        font-size: 0.9rem;
+        color: #555;
+        margin-bottom: 20px;
+    }
+
+    .links{
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    .links a{
+        font-size: 1.5rem;
+        color: #333;
+        text-decoration: none;
+        transition: 0.2s;
+    }
+
+    .links a:hover{
+        color: #0077ff;
+        transform: scale(1.2);
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <img src="https://via.placeholder.com/150" id="profileImg">
+
+    <div class="name">Your Name</div>
+
+    <div class="desc">
+        A short description about yourself.  
+        (Frontend Developer, Student, Tech Enthusiast, etc.)
+    </div>
+
+    <div class="links">
+        <a href="#" id="github"><i class="fa-brands fa-github"></i></a>
+        <a href="#" id="linkedin"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" id="portfolio"><i class="fa-solid fa-globe"></i></a>
+    </div>
+</div>
+
+<script>
+    // Example JS (you can remove or use it)
+    document.getElementById("github").onclick = () => alert("Open GitHub Link");
+</script>
+
+</body>
+</html>
